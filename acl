@@ -1,0 +1,5 @@
+user sensor01
+topic write sensors/temperature
+
+user monitor01
+topic read sensors/temperature
