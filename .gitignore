@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+passwords
+passwords.*
+certs/
+*.key
+*.pem
+*.p12
+*.pfx
+secure.local.conf
+*.pcap
+*.pcapng
+*.log
